@@ -29,7 +29,7 @@ const Registro = () => {
       try {
         await registro(reg);
         navegar("/");
-      } catch (error) {
+      } catch {
         setErrorRegistro(true);
       }
     }

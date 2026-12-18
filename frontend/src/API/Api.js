@@ -1,10 +1,8 @@
 import axios from "axios";
 const api = axios.create();
 
-const baseUrl = import.meta.env.DEV ? "https://thecowboys.lol" : "";
+const baseUrl = import.meta.env.VITE_API_URL || "";
 const token   = import.meta.env.VITE_JWT;
-
-console.log("URL", baseUrl);
 
 const headers = {
   "Content-Type": "application/json",

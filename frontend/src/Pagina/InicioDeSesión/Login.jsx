@@ -33,7 +33,7 @@ const Login = () => {
       const token = await inicioSesion(sesion);
       window.localStorage.setItem("token", JSON.stringify(token));
       navegar("/");
-    } catch (error) {
+    } catch {
       setInicioSesion(true);
     }
   };

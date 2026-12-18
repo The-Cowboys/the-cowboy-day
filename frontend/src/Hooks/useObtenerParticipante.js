@@ -12,7 +12,7 @@ export const useObtenerParticipante = (idCowboy) => {
       const data = await obtenerTontoId(idCowboy);
       setParticipante(data);
       setCarga(false);
-    } catch (err) {
+    } catch {
       navigate(
         "/¡Oops!/Parece/que/tomé/el/camino/equivocado./¡Cuidado/con/los/bandidos/digitales!"
       );
