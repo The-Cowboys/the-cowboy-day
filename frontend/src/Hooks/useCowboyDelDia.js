@@ -10,7 +10,7 @@ export const useCowboyDelDia = () => {
     try {
       const cowboyName = await fetchCowboysToday();
       setCowboy(cowboyName);
-    } catch (error) {
+    } catch {
       setErrorCowboy(true);
       console.log("Error al obtener datos:");
     }

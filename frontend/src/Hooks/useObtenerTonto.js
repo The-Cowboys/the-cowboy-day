@@ -11,7 +11,7 @@ export const useObtenerTonto = () => {
     try {
       const data = await obtenerTonto();
       setTonto(data);
-    } catch (error) {
+    } catch {
       setErrorTonto(true);
       console.log("Error al obtener datos:", "Procesando un tonto");
     } finally {

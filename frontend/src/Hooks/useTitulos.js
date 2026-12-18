@@ -25,7 +25,7 @@ const useTitulos = (idCowboy) => {
       const nuevaLista = [...titulos, tituloCreado];
       setTitulos(nuevaLista);
       setError(false);
-    } catch (err) {
+    } catch {
       setError(true);
       console.log("Hubo un error!!!!!");
     }
